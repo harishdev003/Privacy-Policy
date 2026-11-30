@@ -8,9 +8,9 @@
   "maintenance_to": "2026-09-29T18:00:00+05:30",
   "maintenance_title": "Scheduled Campus Portal Update",
   "maintenance_message": "The campus portal is currently undergoing scheduled system updates. Services will resume shortly.",
-  "min_required_version": "1.0.1",
-  "force_update_url": "",
-  "support_contact": "it-support@institute.edu",
+  "min_required_version": "1.0.4",
+  "force_update_url": "https://play.google.com/store/apps/details?id=com.auxilium_suite.harish_selvam",
+  "support_contact": "erp@auxiliumcollege.edu.in",
   "announcements": [
     "Welcome to Auxilium Campus Portal Mobile ERP."
   ],
