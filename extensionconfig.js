@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "disabledMessage": "Extension is disabled by administrator.",
   "notice": "",
   "sessionDurationMinutes": 60,
